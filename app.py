@@ -1,19 +1,27 @@
-print("Welcome to my Python program!")
+"""
+Study Time Tracker
 
-# Ask the user for input
+This program asks the user how many hours they studied today
+and estimates how many hours they will study in a week if they
+maintain the same pace.
+"""
+
+# Greets the user
+print("Welcome to the Study Time Tracker!")
+
+# Asks the user for today's study time
 hours_input = input("How many hours did you study today? ")
 
 try:
-    # Try to convert the input into a number
-   hours = float(hours_input)
+    # Trys to convert the user's input into a numeric value (float)
+    hours = float(hours_input)
 except ValueError:
-    # If the user types something invalid, like "two"
+    # Handles non-numeric input gracefully
     print("Please enter a valid number for hours studied.")
-    exit()
+    exit()  # Exit early so the program does not crash
 
-# Calculate weekly hours
+# Calculates estimated weekly study time
 weekly_hours = hours * 7
 
-# Display the result
+# Displays the result in clear, friendly language
 print(f"If you keep this up, you are on track to study about {weekly_hours:.1f} hours this week.")
-5
